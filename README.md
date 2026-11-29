@@ -95,7 +95,8 @@ server.py        выделенный сервер
 voxel/           код движка
 layouts/         интерфейс и модели
 textures/        текстуры
-resources/       шрифт, звуки, значки, шейдеры
+resource/        шрифт
+resources/       звуки, значки, шейдеры
 tests/           проверки check_*.py
 ```
 
@@ -117,7 +118,7 @@ tests/           проверки check_*.py
 ### Сторонние материалы
 
 - **Значки редактора:** [Lucid Icons](https://creativecommons.org/publicdomain/zero/1.0/) 1.2, Midhil M (Leo Red), CC0 1.0
-- **Шрифт:** [Diary of an 8-bit mage](https://www.fontspace.com/diary-of-an-8-bit-mage-font-f28455), Chequered Ink. ⚠️ Бесплатен только для некоммерческого использования, лицензия Acrylic на него не распространяется.
+- **Шрифт игры:** `resource/font.ttf`, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
 - Библиотеки pyglet, moderngl, NumPy и Pillow распространяются по своим лицензиям.
 
 ---

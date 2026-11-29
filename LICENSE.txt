@@ -30,7 +30,7 @@ Acrylic Editor — автор @AkiyamaDev
 
 5.1. Значки редактора: Lucid Icons, версия 1.2, автор Midhil M (Leo Red). Лицензия CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
 
-5.2. Шрифт «Diary of an 8-bit mage» (resources/font.ttf и его копии), автор Chequered Ink. Бесплатен только для некоммерческого (личного) использования; для коммерческого нужна отдельная лицензия: https://chequered.ink/font-license/. Страница шрифта: https://www.fontspace.com/diary-of-an-8-bit-mage-font-f28455. Разрешение на коммерческое использование из раздела 2 на этот шрифт не распространяется. Перед коммерческим использованием купите лицензию или замените шрифт.
+5.2. Шрифт игры (resource/font.ttf) распространяется по лицензии CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
 
 6. Прекращение действия
 При нарушении условий разрешения по этой лицензии прекращаются. Они восстанавливаются, если нарушение устранено в течение 30 дней после того, как нарушитель о нём узнал.
