@@ -4,7 +4,7 @@ from PyInstaller.utils.hooks import collect_all
 
 # textures/ (включая blocks/ и ui/ из редактора) и layouts/ (ui.json, models.json, картинки) вшиваются целиком.
 # Если положить такие же папки РЯДОМ с Acrylic.exe, файлы оттуда имеют приоритет (см. voxel/config.py: asset_dirs).
-datas = [('resources', 'resources'), ('resource/font.ttf', 'resource'), ('textures', 'textures'), ('layouts', 'layouts')]
+datas = [('resources', 'resources'), ('textures', 'textures'), ('layouts', 'layouts')]
 binaries = []
 hiddenimports = []
 hiddenimports += collect_submodules('pyglet')
