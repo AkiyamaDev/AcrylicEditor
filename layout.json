@@ -1,0 +1,408 @@
+{
+ "version": 1,
+ "screens": {
+  "menu": {
+   "enabled": true,
+   "elements": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": -482,
+     "y": 462,
+     "w": 200,
+     "h": 100,
+     "fill": true,
+     "text": "",
+     "size": 12,
+     "color": [
+      0,
+      0,
+      0,
+      100
+     ],
+     "color2": [
+      52,
+      27,
+      27,
+      175
+     ],
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "anchor": "c",
+     "x": 2,
+     "y": -192,
+     "w": 0,
+     "h": 0,
+     "fill": false,
+     "text": "ACRYLIC",
+     "size": 60,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": true,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    },
+    {
+     "id": "btn_single",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": -52,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Одиночная игра",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "singleplayer"
+    },
+    {
+     "id": "btn_multi",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 12,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Сетевая игра",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "multiplayer"
+    },
+    {
+     "id": "btn_settings",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 75,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Настройки",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "settings"
+    },
+    {
+     "id": "btn_quit",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 139,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Выйти из игры",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "quit"
+    },
+    {
+     "id": "version",
+     "type": "text",
+     "anchor": "bl",
+     "x": 14,
+     "y": -12,
+     "w": 0,
+     "h": 0,
+     "fill": false,
+     "text": "Acrylic {version}",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "color2": null,
+     "align": "left",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    }
+   ]
+  },
+  "pause": {
+   "enabled": true,
+   "elements": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 200,
+     "h": 100,
+     "fill": true,
+     "text": "",
+     "size": 12,
+     "color": [
+      0,
+      0,
+      0,
+      185
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": -2,
+     "y": 0,
+     "w": 341,
+     "h": 525,
+     "fill": false,
+     "text": "",
+     "size": 12,
+     "color": [
+      238,
+      233,
+      254,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    },
+    {
+     "id": "title",
+     "type": "text",
+     "anchor": "c",
+     "x": -1,
+     "y": -182,
+     "w": 0,
+     "h": 0,
+     "fill": false,
+     "text": "Меню паузы",
+     "size": 26,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": true,
+     "shadow": false,
+     "texture": "auto",
+     "action": ""
+    },
+    {
+     "id": "btn_resume",
+     "type": "button",
+     "anchor": "c",
+     "x": -2,
+     "y": -115,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Продолжить",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "resume"
+    },
+    {
+     "id": "btn_inventory",
+     "type": "button",
+     "anchor": "c",
+     "x": -1,
+     "y": -54,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Инвентарь",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "inventory"
+    },
+    {
+     "id": "btn_settings",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 4,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Настройки",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "settings"
+    },
+    {
+     "id": "btn_console",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 62,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Консоль",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "console"
+    },
+    {
+     "id": "btn_leave",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 120,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "В главное меню",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "leave"
+    },
+    {
+     "id": "btn_quit",
+     "type": "button",
+     "anchor": "c",
+     "x": 0,
+     "y": 178,
+     "w": 273,
+     "h": 65,
+     "fill": false,
+     "text": "Выйти из игры",
+     "size": 12,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "color2": null,
+     "align": "center",
+     "bold": false,
+     "shadow": false,
+     "texture": "auto",
+     "action": "quit"
+    }
+   ]
+  },
+  "hud": {
+   "enabled": true,
+   "elements": []
+  }
+ }
+}

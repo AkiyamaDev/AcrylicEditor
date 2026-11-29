@@ -1,0 +1,2099 @@
+{
+ "version": 2,
+ "settings": {
+  "fov": 75
+ },
+ "scenes": {
+  "menu": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "stretch": true,
+     "x": 0,
+     "y": 0,
+     "w": 1280,
+     "h": 720,
+     "anchor": "c",
+     "color": [
+      0,
+      0,
+      0,
+      140
+     ],
+     "visible": true
+    },
+    {
+     "id": "title_shadow",
+     "type": "label",
+     "x": 3,
+     "y": -184,
+     "w": 600,
+     "h": 70,
+     "anchor": "c",
+     "text": "ACRYLIC",
+     "size": 60,
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "bold": true,
+     "align": "center",
+     "visible": true
+    },
+    {
+     "id": "title",
+     "type": "label",
+     "x": 0,
+     "y": -184,
+     "w": 600,
+     "h": 70,
+     "anchor": "c",
+     "text": "ACRYLIC",
+     "size": 60,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "bold": true,
+     "align": "center",
+     "visible": true
+    },
+    {
+     "id": "btn_single",
+     "type": "button",
+     "x": 0,
+     "y": -32,
+     "w": 273,
+     "h": 64,
+     "anchor": "c",
+     "text": "Одиночная игра",
+     "size": 12,
+     "action": "singleplayer",
+     "skin": "auto",
+     "visible": true
+    },
+    {
+     "id": "btn_multi",
+     "type": "button",
+     "x": 0,
+     "y": 32,
+     "w": 273,
+     "h": 65,
+     "anchor": "c",
+     "text": "Сетевая игра",
+     "size": 12,
+     "action": "multiplayer",
+     "skin": "auto",
+     "visible": true
+    },
+    {
+     "id": "btn_settings",
+     "type": "button",
+     "x": 0,
+     "y": 96,
+     "w": 273,
+     "h": 65,
+     "anchor": "c",
+     "text": "Настройки",
+     "size": 12,
+     "action": "settings",
+     "skin": "auto",
+     "visible": true
+    },
+    {
+     "id": "btn_quit",
+     "type": "button",
+     "x": 0,
+     "y": 160,
+     "w": 273,
+     "h": 65,
+     "anchor": "c",
+     "text": "Выйти из игры",
+     "size": 12,
+     "action": "quit",
+     "skin": "auto",
+     "visible": true
+    },
+    {
+     "id": "version",
+     "type": "label",
+     "x": 14,
+     "y": -8,
+     "w": 200,
+     "h": 14,
+     "anchor": "bl",
+     "text": "Acrylic v1.12-beta",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left",
+     "visible": true
+    }
+   ]
+  },
+  "worlds": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      0,
+      0,
+      0,
+      150
+     ],
+     "color2": [
+      0,
+      0,
+      0,
+      205
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 16,
+     "w": 464,
+     "h": 496,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": 0,
+     "y": -194,
+     "w": 680,
+     "h": 32,
+     "anchor": "c",
+     "visible": true,
+     "text": "Выбор мира",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "world_list",
+     "type": "list",
+     "x": 0,
+     "y": 0,
+     "w": 256,
+     "h": 352,
+     "anchor": "c",
+     "visible": true,
+     "source": "worlds",
+     "row_h": 58,
+     "gap": 8,
+     "size": 7,
+     "empty_text": "Сохранённых миров пока нет"
+    },
+    {
+     "id": "world_error",
+     "type": "label",
+     "x": 0,
+     "y": 256,
+     "w": 624,
+     "h": 18,
+     "anchor": "c",
+     "visible": true,
+     "text": "{world_error}",
+     "size": 9,
+     "color": [
+      255,
+      125,
+      105,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "scroll_info",
+     "type": "label",
+     "x": 0,
+     "y": -216,
+     "w": 624,
+     "h": 18,
+     "anchor": "c",
+     "visible": true,
+     "text": "{world_scroll_info}",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "btn_new",
+     "type": "button",
+     "x": -128,
+     "y": 224,
+     "w": 168,
+     "h": 40,
+     "anchor": "c",
+     "visible": true,
+     "text": "Создать новый мир",
+     "size": 9,
+     "action": "world_new",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_back",
+     "type": "button",
+     "x": 120,
+     "y": 224,
+     "w": 168,
+     "h": 40,
+     "anchor": "c",
+     "visible": true,
+     "text": "Назад",
+     "size": 11,
+     "action": "world_back",
+     "skin": "auto"
+    }
+   ]
+  },
+  "create_world": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      0,
+      0,
+      0,
+      155
+     ],
+     "color2": [
+      0,
+      0,
+      0,
+      210
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 12,
+     "w": 620,
+     "h": 500,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": 0,
+     "y": -196,
+     "w": 620,
+     "h": 32,
+     "anchor": "c",
+     "visible": true,
+     "text": "Создание мира",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "lbl_name",
+     "type": "label",
+     "x": 0,
+     "y": -146,
+     "w": 552,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Название мира",
+     "size": 10,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_name",
+     "type": "field",
+     "x": 0,
+     "y": -110,
+     "w": 552,
+     "h": 36,
+     "anchor": "c",
+     "visible": true,
+     "bind": "world.name",
+     "hint": "Например: Мой мир"
+    },
+    {
+     "id": "lbl_seed",
+     "type": "label",
+     "x": 0,
+     "y": -62,
+     "w": 552,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Seed (оставь пустым для случайного)",
+     "size": 10,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_seed",
+     "type": "field",
+     "x": 0,
+     "y": -33,
+     "w": 552,
+     "h": 34,
+     "anchor": "c",
+     "visible": true,
+     "bind": "world.seed",
+     "hint": "Случайный seed"
+    },
+    {
+     "id": "lbl_type",
+     "type": "label",
+     "x": 0,
+     "y": 18,
+     "w": 552,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Тип мира",
+     "size": 10,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "type_beautiful",
+     "type": "button",
+     "x": -187,
+     "y": 107,
+     "w": 179,
+     "h": 50,
+     "anchor": "c",
+     "visible": true,
+     "text": "Красивый",
+     "size": 10,
+     "action": "world_type:beautiful",
+     "skin": "auto",
+     "active": "world_type=beautiful"
+    },
+    {
+     "id": "hint_beautiful",
+     "type": "label",
+     "x": -187,
+     "y": 150,
+     "w": 179,
+     "h": 24,
+     "anchor": "c",
+     "visible": true,
+     "text": "Больше биомов и выразительный рельеф",
+     "size": 8,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "type_normal",
+     "type": "button",
+     "x": 0,
+     "y": 107,
+     "w": 179,
+     "h": 50,
+     "anchor": "c",
+     "visible": true,
+     "text": "Обычный",
+     "size": 10,
+     "action": "world_type:normal",
+     "skin": "auto",
+     "active": "world_type=normal"
+    },
+    {
+     "id": "hint_normal",
+     "type": "label",
+     "x": 0,
+     "y": 150,
+     "w": 179,
+     "h": 24,
+     "anchor": "c",
+     "visible": true,
+     "text": "Классический спокойный ландшафт",
+     "size": 8,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "type_flat",
+     "type": "button",
+     "x": 187,
+     "y": 107,
+     "w": 179,
+     "h": 50,
+     "anchor": "c",
+     "visible": true,
+     "text": "Плоский",
+     "size": 10,
+     "action": "world_type:flat",
+     "skin": "auto",
+     "active": "world_type=flat"
+    },
+    {
+     "id": "hint_flat",
+     "type": "label",
+     "x": 187,
+     "y": 150,
+     "w": 179,
+     "h": 24,
+     "anchor": "c",
+     "visible": true,
+     "text": "Ровная площадка для строительства",
+     "size": 8,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "world_error",
+     "type": "label",
+     "x": 0,
+     "y": 173,
+     "w": 552,
+     "h": 18,
+     "anchor": "c",
+     "visible": true,
+     "text": "{world_error}",
+     "size": 9,
+     "color": [
+      255,
+      125,
+      105,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "btn_create",
+     "type": "button",
+     "x": -200,
+     "y": 208,
+     "w": 160,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Создать и играть",
+     "size": 10,
+     "action": "world_create",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_cancel",
+     "type": "button",
+     "x": 192,
+     "y": 208,
+     "w": 160,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Отмена",
+     "size": 11,
+     "action": "world_cancel",
+     "skin": "auto"
+    }
+   ]
+  },
+  "multi": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      0,
+      0,
+      0,
+      175
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 720,
+     "h": 580,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": -82,
+     "y": -255,
+     "w": 500,
+     "h": 30,
+     "anchor": "c",
+     "visible": true,
+     "text": "Сетевая игра",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "subcaption",
+     "type": "label",
+     "x": -2,
+     "y": -228,
+     "w": 660,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Укажите ник, IP и порт — или выберите сервер из найденных в вашей сети",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "lbl_nick",
+     "type": "label",
+     "x": -232,
+     "y": -207,
+     "w": 200,
+     "h": 14,
+     "anchor": "c",
+     "visible": true,
+     "text": "Ник",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_nick",
+     "type": "field",
+     "x": -232,
+     "y": -179,
+     "w": 200,
+     "h": 34,
+     "anchor": "c",
+     "visible": true,
+     "bind": "mp.nick",
+     "hint": "Player"
+    },
+    {
+     "id": "lbl_ip",
+     "type": "label",
+     "x": 40,
+     "y": -207,
+     "w": 316,
+     "h": 14,
+     "anchor": "c",
+     "visible": true,
+     "text": "IP-адрес",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_ip",
+     "type": "field",
+     "x": 40,
+     "y": -179,
+     "w": 316,
+     "h": 34,
+     "anchor": "c",
+     "visible": true,
+     "bind": "mp.ip",
+     "hint": "192.168.0.10"
+    },
+    {
+     "id": "lbl_port",
+     "type": "label",
+     "x": 272,
+     "y": -207,
+     "w": 120,
+     "h": 14,
+     "anchor": "c",
+     "visible": true,
+     "text": "Порт",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_port",
+     "type": "field",
+     "x": 272,
+     "y": -179,
+     "w": 120,
+     "h": 34,
+     "anchor": "c",
+     "visible": true,
+     "bind": "mp.port",
+     "hint": "25565"
+    },
+    {
+     "id": "lan_caption",
+     "type": "label",
+     "x": -162,
+     "y": -135,
+     "w": 340,
+     "h": 18,
+     "anchor": "c",
+     "visible": true,
+     "text": "Серверы в локальной сети",
+     "size": 11,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "lan_status",
+     "type": "label",
+     "x": 108,
+     "y": -134,
+     "w": 200,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "{lan_status}",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "right"
+    },
+    {
+     "id": "btn_refresh",
+     "type": "button",
+     "x": 277,
+     "y": -133,
+     "w": 110,
+     "h": 28,
+     "anchor": "c",
+     "visible": true,
+     "text": "Обновить",
+     "size": 10,
+     "action": "mp_refresh",
+     "skin": "auto"
+    },
+    {
+     "id": "server_list",
+     "type": "list",
+     "x": 0,
+     "y": 13,
+     "w": 664,
+     "h": 246,
+     "anchor": "c",
+     "visible": true,
+     "source": "servers",
+     "row_h": 54,
+     "gap": 6,
+     "size": 11,
+     "empty_text": "Серверы не найдены",
+     "empty_hint": "Запустите server.py в этой сети или введите адрес вручную"
+    },
+    {
+     "id": "mp_error",
+     "type": "label",
+     "x": 0,
+     "y": 158,
+     "w": 664,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "{mp_error}",
+     "size": 10,
+     "color": [
+      255,
+      125,
+      105,
+      255
+     ],
+     "align": "left",
+     "show_if": "mp_error"
+    },
+    {
+     "id": "mp_hint",
+     "type": "label",
+     "x": 0,
+     "y": 158,
+     "w": 664,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Двойной клик по серверу — быстрое подключение · Tab — следующее поле",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "left",
+     "show_if": "!mp_error"
+    },
+    {
+     "id": "btn_connect",
+     "type": "button",
+     "x": -172,
+     "y": 241,
+     "w": 320,
+     "h": 46,
+     "anchor": "c",
+     "visible": true,
+     "text": "Подключиться",
+     "size": 12,
+     "action": "mp_connect",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_back",
+     "type": "button",
+     "x": 252,
+     "y": 241,
+     "w": 160,
+     "h": 46,
+     "anchor": "c",
+     "visible": true,
+     "text": "Назад",
+     "size": 12,
+     "action": "mp_back",
+     "skin": "auto"
+    }
+   ]
+  },
+  "connecting": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      0,
+      0,
+      0,
+      190
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 440,
+     "h": 250,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": 0,
+     "y": -83,
+     "w": 440,
+     "h": 32,
+     "anchor": "c",
+     "visible": true,
+     "text": "Подключение",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "conn_text",
+     "type": "label",
+     "x": 0,
+     "y": -53,
+     "w": 400,
+     "h": 20,
+     "anchor": "c",
+     "visible": true,
+     "text": "{conn_text}",
+     "size": 11,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "conn_status",
+     "type": "label",
+     "x": 0,
+     "y": -21,
+     "w": 400,
+     "h": 20,
+     "anchor": "c",
+     "visible": true,
+     "text": "{conn_status}",
+     "size": 10,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "mods_bar",
+     "type": "progress",
+     "x": 0,
+     "y": 29,
+     "w": 360,
+     "h": 8,
+     "anchor": "c",
+     "visible": true,
+     "bind": "mods"
+    },
+    {
+     "id": "btn_cancel",
+     "type": "button",
+     "x": 0,
+     "y": 77,
+     "w": 220,
+     "h": 44,
+     "anchor": "c",
+     "visible": true,
+     "text": "Отмена",
+     "size": 12,
+     "action": "mp_cancel",
+     "skin": "auto"
+    }
+   ]
+  },
+  "settings": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      8,
+      9,
+      12,
+      178
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 1056,
+     "h": 608,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": 0,
+     "y": -261,
+     "w": 520,
+     "h": 44,
+     "anchor": "c",
+     "visible": true,
+     "text": "НАСТРОЙКИ",
+     "size": 21,
+     "bold": true,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "sec_profile",
+     "type": "label",
+     "x": 174,
+     "y": -200,
+     "w": 420,
+     "h": 42,
+     "anchor": "l",
+     "visible": true,
+     "text": "ПРОФИЛЬ И ВИД",
+     "size": 9,
+     "bold": true,
+     "color": [
+      255,
+      220,
+      180,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "lbl_nick",
+     "type": "label",
+     "x": -416,
+     "y": -160,
+     "w": 100,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "Ник игрока",
+     "size": 9,
+     "color": [
+      244,
+      226,
+      204,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "fld_nick",
+     "type": "field",
+     "x": -376,
+     "y": -120,
+     "w": 180,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "bind": "cfg.nick",
+     "hint": "Player"
+    },
+    {
+     "id": "btn_skin",
+     "type": "button",
+     "x": 360,
+     "y": 200,
+     "w": 160,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "Выбрать скин",
+     "size": 8,
+     "action": "choose_skin",
+     "skin": "auto"
+    },
+    {
+     "id": "lbl_rd",
+     "type": "label",
+     "x": -376,
+     "y": -40,
+     "w": 192,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Дальность прорисовки",
+     "size": 9,
+     "color": [
+      244,
+      226,
+      204,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "minus_rd",
+     "type": "button",
+     "x": -248,
+     "y": -32,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "−",
+     "size": 14,
+     "action": "set:rd:-1",
+     "skin": "auto"
+    },
+    {
+     "id": "val_rd",
+     "type": "label",
+     "x": -176,
+     "y": -32,
+     "w": 80,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "{rd}",
+     "size": 9,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "plus_rd",
+     "type": "button",
+     "x": -112,
+     "y": -32,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "+",
+     "size": 14,
+     "action": "set:rd:1",
+     "skin": "auto"
+    },
+    {
+     "id": "lbl_sens",
+     "type": "label",
+     "x": -376,
+     "y": 24,
+     "w": 192,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Чувствительность",
+     "size": 9,
+     "color": [
+      244,
+      226,
+      204,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "minus_sens",
+     "type": "button",
+     "x": -248,
+     "y": 24,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "−",
+     "size": 14,
+     "action": "set:sens:-1",
+     "skin": "auto"
+    },
+    {
+     "id": "val_sens",
+     "type": "label",
+     "x": -176,
+     "y": 24,
+     "w": 80,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "{sens}",
+     "size": 9,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "plus_sens",
+     "type": "button",
+     "x": -112,
+     "y": 24,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "+",
+     "size": 14,
+     "action": "set:sens:1",
+     "skin": "auto"
+    },
+    {
+     "id": "lbl_fov",
+     "type": "label",
+     "x": -372,
+     "y": 80,
+     "w": 200,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Поле зрения",
+     "size": 9,
+     "color": [
+      244,
+      226,
+      204,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "minus_fov",
+     "type": "button",
+     "x": -248,
+     "y": 80,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "−",
+     "size": 14,
+     "action": "set:fov:-1",
+     "skin": "auto"
+    },
+    {
+     "id": "val_fov",
+     "type": "label",
+     "x": -176,
+     "y": 80,
+     "w": 80,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "{fov}",
+     "size": 9,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "plus_fov",
+     "type": "button",
+     "x": -112,
+     "y": 80,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "+",
+     "size": 14,
+     "action": "set:fov:1",
+     "skin": "auto"
+    },
+    {
+     "id": "lbl_volume",
+     "type": "label",
+     "x": -376,
+     "y": 136,
+     "w": 192,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Громкость",
+     "size": 9,
+     "color": [
+      244,
+      226,
+      204,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "minus_volume",
+     "type": "button",
+     "x": -248,
+     "y": 136,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "−",
+     "size": 14,
+     "action": "set:volume:-1",
+     "skin": "auto"
+    },
+    {
+     "id": "val_volume",
+     "type": "label",
+     "x": -176,
+     "y": 136,
+     "w": 80,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "{volume}",
+     "size": 9,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "plus_volume",
+     "type": "button",
+     "x": -112,
+     "y": 136,
+     "w": 48,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "+",
+     "size": 14,
+     "action": "set:volume:1",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_particles",
+     "type": "button",
+     "x": 56,
+     "y": -32,
+     "w": 176,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "text": "Частицы: {particles}",
+     "size": 8,
+     "action": "set:particles:0",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_bob",
+     "type": "button",
+     "x": 56,
+     "y": 24,
+     "w": 175,
+     "h": 42,
+     "anchor": "c",
+     "visible": true,
+     "text": "Покачивание: {bob}",
+     "size": 8,
+     "action": "set:bob:0",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_back",
+     "type": "button",
+     "x": -16,
+     "y": 248,
+     "w": 304,
+     "h": 64,
+     "anchor": "c",
+     "visible": true,
+     "text": "Назад",
+     "size": 10,
+     "action": "back",
+     "skin": "auto"
+    },
+    {
+     "id": "skinpreview",
+     "type": "skinpreview",
+     "x": -165,
+     "y": 24,
+     "anchor": "r",
+     "visible": true,
+     "w": 230,
+     "h": 300
+    },
+    {
+     "id": "sec_profile_2",
+     "type": "label",
+     "x": 176,
+     "y": -72,
+     "w": 420,
+     "h": 42,
+     "anchor": "l",
+     "visible": true,
+     "text": "ГРАФИКА",
+     "size": 9,
+     "bold": true,
+     "color": [
+      255,
+      220,
+      180,
+      255
+     ],
+     "align": "left"
+    }
+   ]
+  },
+  "pause": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      8,
+      9,
+      12,
+      178
+     ]
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "x": 0,
+     "y": -261,
+     "w": 520,
+     "h": 44,
+     "anchor": "c",
+     "visible": true,
+     "text": "ПАУЗА",
+     "size": 30,
+     "bold": true,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "btn_resume",
+     "type": "button",
+     "x": 0,
+     "y": -152,
+     "w": 273,
+     "h": 64,
+     "anchor": "c",
+     "visible": true,
+     "text": "Продолжить",
+     "size": 11,
+     "action": "resume",
+     "skin": "auto",
+     "accent": true
+    },
+    {
+     "id": "btn_inventory",
+     "type": "button",
+     "x": 0,
+     "y": -88,
+     "w": 273,
+     "h": 64,
+     "anchor": "c",
+     "visible": true,
+     "text": "Инвентарь и создание",
+     "size": 11,
+     "action": "inventory",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_settings",
+     "type": "button",
+     "x": 0,
+     "y": -24,
+     "w": 273,
+     "h": 65,
+     "anchor": "c",
+     "visible": true,
+     "text": "Настройки",
+     "size": 11,
+     "action": "settings",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_console",
+     "type": "button",
+     "x": 0,
+     "y": 40,
+     "w": 273,
+     "h": 64,
+     "anchor": "c",
+     "visible": true,
+     "text": "Командная консоль",
+     "size": 11,
+     "action": "console",
+     "skin": "auto"
+    },
+    {
+     "id": "btn_leave",
+     "type": "button",
+     "x": 0,
+     "y": 104,
+     "w": 273,
+     "h": 65,
+     "anchor": "c",
+     "visible": true,
+     "text": "Сохранить и выйти в меню",
+     "size": 11,
+     "action": "leave",
+     "skin": "auto"
+    }
+   ]
+  },
+  "inv": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "dim",
+     "type": "rect",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 100,
+     "h": 40,
+     "visible": true,
+     "stretch": true,
+     "color": [
+      7,
+      8,
+      10,
+      178
+     ]
+    },
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 920,
+     "h": 590,
+     "visible": true
+    },
+    {
+     "id": "strip",
+     "type": "rect",
+     "x": 0,
+     "y": -290,
+     "w": 916,
+     "h": 5,
+     "anchor": "c",
+     "visible": true,
+     "color": [
+      199,
+      133,
+      77,
+      255
+     ]
+    },
+    {
+     "id": "caption_creative",
+     "type": "label",
+     "x": -236,
+     "y": -259,
+     "w": 400,
+     "h": 36,
+     "anchor": "c",
+     "visible": true,
+     "text": "АРСЕНАЛ",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "left",
+     "mode": "creative"
+    },
+    {
+     "id": "caption_survival",
+     "type": "label",
+     "x": -236,
+     "y": -259,
+     "w": 400,
+     "h": 36,
+     "anchor": "c",
+     "visible": true,
+     "text": "РЮКЗАК",
+     "size": 18,
+     "bold": true,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "left",
+     "mode": "survival"
+    },
+    {
+     "id": "preview",
+     "type": "skinpreview",
+     "x": 315,
+     "y": -30,
+     "w": 230,
+     "h": 300,
+     "anchor": "c",
+     "visible": true
+    },
+    {
+     "id": "lbl_preview",
+     "type": "label",
+     "x": 315,
+     "y": -196,
+     "w": 230,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "ПЕРСОНАЖ",
+     "size": 8,
+     "bold": true,
+     "color": [
+      222,
+      183,
+      140,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "skin_name",
+     "type": "label",
+     "x": 315,
+     "y": 134,
+     "w": 230,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "Скин: {skin}",
+     "size": 7,
+     "color": [
+      183,
+      155,
+      130,
+      255
+     ],
+     "align": "center"
+    },
+    {
+     "id": "tabs",
+     "type": "grid",
+     "x": -260,
+     "y": -202,
+     "w": 353,
+     "h": 38,
+     "anchor": "c",
+     "visible": true,
+     "source": "tabs",
+     "cell": 38,
+     "gap": 7,
+     "cols": 8,
+     "mode": "creative"
+    },
+    {
+     "id": "items",
+     "type": "grid",
+     "x": -243,
+     "y": 0,
+     "w": 386,
+     "h": 239,
+     "anchor": "c",
+     "visible": true,
+     "source": "creative",
+     "cell": 43,
+     "gap": 6,
+     "cols": 8,
+     "mode": "creative"
+    },
+    {
+     "id": "item_name",
+     "type": "label",
+     "x": -176,
+     "y": 113,
+     "w": 520,
+     "h": 20,
+     "anchor": "c",
+     "visible": true,
+     "text": "{item_name}",
+     "size": 10,
+     "bold": true,
+     "color": [
+      255,
+      241,
+      220,
+      255
+     ],
+     "align": "left",
+     "mode": "creative"
+    },
+    {
+     "id": "item_desc",
+     "type": "label",
+     "x": -176,
+     "y": 131,
+     "w": 520,
+     "h": 18,
+     "anchor": "c",
+     "visible": true,
+     "text": "{item_desc}",
+     "size": 7,
+     "color": [
+      188,
+      159,
+      133,
+      255
+     ],
+     "align": "left",
+     "mode": "creative"
+    },
+    {
+     "id": "lbl_bag",
+     "type": "label",
+     "x": -286,
+     "y": -149,
+     "w": 300,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "СУМКИ",
+     "size": 8,
+     "bold": true,
+     "color": [
+      224,
+      184,
+      140,
+      255
+     ],
+     "align": "left",
+     "mode": "survival"
+    },
+    {
+     "id": "bag",
+     "type": "grid",
+     "x": -236,
+     "y": -64,
+     "w": 400,
+     "h": 130,
+     "anchor": "c",
+     "visible": true,
+     "source": "bag",
+     "cell": 40,
+     "gap": 5,
+     "cols": 9,
+     "mode": "survival"
+    },
+    {
+     "id": "lbl_craft",
+     "type": "label",
+     "x": -286,
+     "y": 10,
+     "w": 300,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "МАСТЕРСКАЯ",
+     "size": 8,
+     "bold": true,
+     "color": [
+      224,
+      184,
+      140,
+      255
+     ],
+     "align": "left",
+     "mode": "survival"
+    },
+    {
+     "id": "recipes",
+     "type": "grid",
+     "x": -220,
+     "y": 92,
+     "w": 424,
+     "h": 152,
+     "anchor": "c",
+     "visible": true,
+     "source": "recipes",
+     "cell": 210,
+     "cell_h": 44,
+     "gap": 8,
+     "cols": 2,
+     "mode": "survival"
+    },
+    {
+     "id": "lbl_hotbar",
+     "type": "label",
+     "x": -236,
+     "y": 199,
+     "w": 400,
+     "h": 16,
+     "anchor": "c",
+     "visible": true,
+     "text": "ПАНЕЛЬ БЫСТРОГО ДОСТУПА",
+     "size": 8,
+     "bold": true,
+     "color": [
+      224,
+      184,
+      140,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "hotbar_slots",
+     "type": "grid",
+     "x": -16,
+     "y": 232,
+     "w": 832,
+     "h": 48,
+     "anchor": "c",
+     "visible": true,
+     "source": "hotbar_slots",
+     "cell": 43,
+     "gap": 6,
+     "cols": 9
+    }
+   ]
+  },
+  "play": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "crosshair",
+     "type": "crosshair",
+     "anchor": "c",
+     "x": 0,
+     "y": 0,
+     "w": 18,
+     "h": 18,
+     "visible": true
+    },
+    {
+     "id": "mining",
+     "type": "progress",
+     "anchor": "c",
+     "x": 0,
+     "y": 21,
+     "w": 88,
+     "h": 7,
+     "visible": true,
+     "bind": "mining"
+    },
+    {
+     "id": "health",
+     "type": "health",
+     "anchor": "b",
+     "x": 0,
+     "y": -72,
+     "w": 496,
+     "h": 8,
+     "visible": true,
+     "mode": "survival"
+    },
+    {
+     "id": "hotbar",
+     "type": "hotbar",
+     "anchor": "b",
+     "x": 0,
+     "y": -16,
+     "w": 498,
+     "h": 50,
+     "visible": true
+    },
+    {
+     "id": "itemname",
+     "type": "itemname",
+     "anchor": "b",
+     "x": 0,
+     "y": -96,
+     "w": 300,
+     "h": 40,
+     "visible": true
+    },
+    {
+     "id": "debug_lines",
+     "type": "hudlines",
+     "anchor": "tl",
+     "x": 16,
+     "y": 0,
+     "w": 432,
+     "h": 152,
+     "visible": true,
+     "states": [
+      "play",
+      "chat"
+     ],
+     "size": 1,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ]
+    },
+    {
+     "id": "recent_log",
+     "type": "log",
+     "anchor": "bl",
+     "x": 8,
+     "y": -128,
+     "w": 620,
+     "h": 102,
+     "visible": true,
+     "source": "recent",
+     "rows": 6,
+     "states": [
+      "play"
+     ]
+    }
+   ]
+  },
+  "chat": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "bl",
+     "x": 16,
+     "y": -112,
+     "w": 760,
+     "h": 232,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "anchor": "bl",
+     "x": 24,
+     "y": -320,
+     "w": 200,
+     "h": 16,
+     "visible": true,
+     "text": "ЧАТ МИРА",
+     "size": 9,
+     "bold": true,
+     "color": [
+      230,
+      190,
+      145,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "chat_input",
+     "type": "input",
+     "anchor": "bl",
+     "x": 16,
+     "y": -72,
+     "w": 760,
+     "h": 32,
+     "visible": true,
+     "bind": "chat"
+    },
+    {
+     "id": "chat_log",
+     "type": "log",
+     "anchor": "bl",
+     "x": 24,
+     "y": -120,
+     "w": 736,
+     "h": 192,
+     "visible": true,
+     "source": "chat",
+     "rows": 8
+    }
+   ]
+  },
+  "console": {
+   "replace": true,
+   "widgets": [
+    {
+     "id": "panel",
+     "type": "panel",
+     "anchor": "tl",
+     "x": 16,
+     "y": 16,
+     "w": 1248,
+     "h": 640,
+     "visible": true
+    },
+    {
+     "id": "caption",
+     "type": "label",
+     "anchor": "tl",
+     "x": 30,
+     "y": 24,
+     "w": 300,
+     "h": 20,
+     "visible": true,
+     "text": "Консоль",
+     "size": 12,
+     "bold": true,
+     "color": [
+      255,
+      245,
+      232,
+      255
+     ],
+     "align": "left"
+    },
+    {
+     "id": "hint",
+     "type": "label",
+     "anchor": "tl",
+     "x": 648,
+     "y": 24,
+     "w": 600,
+     "h": 20,
+     "visible": true,
+     "text": "help — команды · ↑↓ история · PgUp/PgDn прокрутка · Esc/` закрыть",
+     "size": 9,
+     "color": [
+      218,
+      190,
+      160,
+      255
+     ],
+     "align": "right"
+    },
+    {
+     "id": "console_log",
+     "type": "log",
+     "anchor": "tl",
+     "x": 24,
+     "y": 56,
+     "w": 1224,
+     "h": 592,
+     "visible": true,
+     "source": "console",
+     "rows": 21
+    },
+    {
+     "id": "console_input",
+     "type": "input",
+     "anchor": "tl",
+     "x": 16,
+     "y": 664,
+     "w": 1240,
+     "h": 48,
+     "visible": true,
+     "bind": "console"
+    }
+   ]
+  }
+ }
+}

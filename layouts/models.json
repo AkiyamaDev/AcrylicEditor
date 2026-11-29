@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "player": {
+  "scale": 0.9,
+  "crouch_drop": 0.1,
+  "parts": [
+   {
+    "id": "leg_r",
+    "kind": "limb",
+    "pivot": [
+     -0.1125,
+     0.75,
+     0.0
+    ],
+    "half": [
+     0.1125,
+     0.375,
+     0.1125
+    ],
+    "swing": 0.45,
+    "uv": "RLEG",
+    "overlay_uv": "RLEG_O",
+    "overlay_half": [
+     0.116,
+     0.379,
+     0.116
+    ],
+    "enabled": true
+   },
+   {
+    "id": "leg_l",
+    "kind": "limb",
+    "pivot": [
+     0.1125,
+     0.75,
+     0.0
+    ],
+    "half": [
+     0.1125,
+     0.375,
+     0.1125
+    ],
+    "swing": -0.45,
+    "uv": "LLEG",
+    "uv_legacy": "RLEG",
+    "overlay_uv": "LLEG_O",
+    "overlay_half": [
+     0.116,
+     0.379,
+     0.116
+    ],
+    "enabled": true
+   },
+   {
+    "id": "body",
+    "kind": "body",
+    "center": [
+     0.0,
+     1.0125,
+     0.0
+    ],
+    "half": [
+     0.225,
+     0.3375,
+     0.1125
+    ],
+    "squash": 0.12,
+    "uv": "BODY",
+    "overlay_uv": "BODY_O",
+    "overlay_half": [
+     0.229,
+     0.3415,
+     0.116
+    ],
+    "enabled": true
+   },
+   {
+    "id": "arm_r",
+    "kind": "limb",
+    "pivot": [
+     -0.3375,
+     1.35,
+     0.0
+    ],
+    "half": [
+     0.1125,
+     0.3375,
+     0.1125
+    ],
+    "swing": -0.55,
+    "uv": "RARM",
+    "overlay_uv": "RARM_O",
+    "overlay_half": [
+     0.116,
+     0.341,
+     0.116
+    ],
+    "enabled": true
+   },
+   {
+    "id": "arm_l",
+    "kind": "limb",
+    "pivot": [
+     0.3375,
+     1.35,
+     0.0
+    ],
+    "half": [
+     0.1125,
+     0.3375,
+     0.1125
+    ],
+    "swing": 0.55,
+    "uv": "LARM",
+    "uv_legacy": "RARM",
+    "overlay_uv": "LARM_O",
+    "overlay_half": [
+     0.116,
+     0.341,
+     0.116
+    ],
+    "enabled": true
+   },
+   {
+    "id": "head",
+    "kind": "head",
+    "center": [
+     0.0,
+     1.575,
+     0.0
+    ],
+    "half": [
+     0.225,
+     0.225,
+     0.225
+    ],
+    "uv": "HEAD",
+    "overlay_uv": "HEAD_O",
+    "overlay_half": [
+     0.229,
+     0.229,
+     0.229
+    ],
+    "enabled": true
+   },
+   {
+    "id": "held_item",
+    "kind": "item",
+    "center": [
+     0.43,
+     0.78,
+     -0.02
+    ],
+    "half": [
+     0.105,
+     0.105,
+     0.105
+    ],
+    "swing": 0.35,
+    "uv": "RARM",
+    "enabled": true
+   }
+  ]
+ },
+ "hand": {
+  "half": [
+   0.125,
+   0.375,
+   0.125
+  ],
+  "overlay_half": [
+   0.132,
+   0.382,
+   0.132
+  ]
+ }
+}
